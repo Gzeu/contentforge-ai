@@ -3,6 +3,7 @@ module.exports = {
     tailwindcss: {},
     autoprefixer: {
       flexbox: 'osgrid',
+      grid: 'auto-place-cols',
     },
   },
 };
