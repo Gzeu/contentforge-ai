@@ -4,6 +4,7 @@ module.exports = {
     autoprefixer: {
       flexbox: 'osgrid',
       grid: 'auto-place-cols',
+      overrideBrowserslist: ['> 1%', 'last 2 versions', 'not dead'],
     },
   },
 };
